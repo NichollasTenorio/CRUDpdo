@@ -41,7 +41,7 @@ $users = $sql->fetchAll(\PDO::FETCH_CLASS, User::class);
                                     
                                     <td class="text-end">
                                         <a href="update.php?id=<?= $user->getID() ?>" class="btn btn-warning btn-sm text-light">Editar</a>
-                                        <a href="delete.php?id=<?= $user->getID() ?>" class="btn btn-danger btn-sm" onclick="return confirm('Tem certeza?')">Deletar</a>
+                                        <a href="../actions/delete.php?= $user->getID() ?>" class="btn btn-danger btn-sm" onclick="return confirm('Tem certeza?')">Deletar</a>
                                     </td>
                                 </tr>
                             <?php endforeach; ?>
